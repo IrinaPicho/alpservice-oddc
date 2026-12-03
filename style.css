@@ -333,6 +333,18 @@ input, select, textarea { font: inherit; color: inherit; }
 }
 .recent-row:hover { border-color: var(--brand-red); }
 .recent-empty { font-size: 13px; color: var(--ink-faint); padding: 8px 2px; }
+
+.lesson-list { display: flex; flex-direction: column; gap: 4px; }
+.lesson-card { padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.lesson-title { font-size: 15px; font-weight: 600; }
+.lesson-watch-btn {
+  flex: none; display: inline-flex; align-items: center; justify-content: center;
+  height: 36px; padding: 0 16px; border-radius: var(--radius-sm); border: none;
+  background: var(--brand-red); color: #ffffff; text-decoration: none;
+  font-family: var(--font-display); font-weight: 600; font-size: 13.5px; cursor: pointer;
+  transition: opacity var(--dur) var(--ease);
+}
+.lesson-watch-btn:hover { opacity: .92; }
 .cat-icon-chip {
   width: 32px; height: 32px; border-radius: 0; flex-shrink: 0;
   display: flex; align-items: center; justify-content: center;
@@ -763,6 +775,8 @@ input, select, textarea { font: inherit; color: inherit; }
 }
 .emp-edit-note { font-size: 12.5px; color: var(--ink-faint); line-height: 1.4; }
 .emp-edit-actions { display: flex; align-items: center; justify-content: flex-end; gap: 14px; }
+.acc-email-row { display: flex; gap: 8px; align-items: center; }
+.acc-email-row input { flex: 1; min-width: 0; }
 
 /* Дополнительные проекты сотрудника — строки "шифр + заказчик" с кнопкой
    удаления, добавляются через "+ Добавить проект" (и в форме регистрации
